@@ -1,0 +1,14 @@
+{
+  "product": "citrus",
+  "quantity": 3,
+  "stock": {
+    "citrus": [
+      4,
+      850
+    ],
+    "lavender": [
+      8,
+      900
+    ]
+  }
+}

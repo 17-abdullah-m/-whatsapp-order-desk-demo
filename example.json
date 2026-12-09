@@ -1,0 +1,25 @@
+{
+  "slug": "order-desk",
+  "name": "WhatsApp Order Desk",
+  "goal": "Turn a simulated chat order into a priced draft or a stock question.",
+  "input": {
+    "product": "citrus",
+    "quantity": 3,
+    "stock": {
+      "citrus": [
+        4,
+        850
+      ],
+      "lavender": [
+        8,
+        900
+      ]
+    }
+  },
+  "alternative": {
+    "quantity": 6
+  },
+  "tool": "Check inventory and price",
+  "sector": "Commerce",
+  "columns": {}
+}
